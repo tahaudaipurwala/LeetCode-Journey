@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/helloAi0/LeetCode-Journey/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/helloAi0/LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/helloAi0/LeetCode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -26,4 +27,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/helloAi0/LeetCode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/helloAi0/LeetCode-Journey/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/helloAi0/LeetCode-Journey/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/helloAi0/LeetCode-Journey/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
