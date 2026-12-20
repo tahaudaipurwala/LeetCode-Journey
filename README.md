@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/helloAi0/LeetCode-Journey/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/helloAi0/LeetCode-Journey/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/helloAi0/LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/helloAi0/LeetCode-Journey/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/helloAi0/LeetCode-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -44,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/helloAi0/LeetCode-Journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/helloAi0/LeetCode-Journey/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/helloAi0/LeetCode-Journey/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
