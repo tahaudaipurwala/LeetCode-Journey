@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0301-remove-invalid-parentheses](https://github.com/helloAi0/LeetCode-Journey/tree/master/0301-remove-invalid-parentheses) |
 | [1992-find-all-groups-of-farmland](https://github.com/helloAi0/LeetCode-Journey/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -53,4 +54,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/helloAi0/LeetCode-Journey/tree/master/2104-sum-of-subarray-ranges) |
+## String
+|  |
+| ------- |
+| [0301-remove-invalid-parentheses](https://github.com/helloAi0/LeetCode-Journey/tree/master/0301-remove-invalid-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0301-remove-invalid-parentheses](https://github.com/helloAi0/LeetCode-Journey/tree/master/0301-remove-invalid-parentheses) |
 <!---LeetCode Topics End-->
