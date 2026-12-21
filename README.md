@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/helloAi0/LeetCode-Journey/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/helloAi0/LeetCode-Journey/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/helloAi0/LeetCode-Journey/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/helloAi0/LeetCode-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Backtracking
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/helloAi0/LeetCode-Journey/tree/master/0678-valid-parenthesis-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/helloAi0/LeetCode-Journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Bracket Sequences
 |  |
 | ------- |
